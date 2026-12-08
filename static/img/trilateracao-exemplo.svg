@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="640" height="400" rx="12" fill="#121214"/>
+  <rect x="0" y="0" width="180" height="400" rx="12" fill="#18181b"/>
+  <rect x="168" y="0" width="12" height="400" fill="#18181b"/>
+  <line x1="180" y1="0" x2="180" y2="400" stroke="#27272a"/>
+  <text x="20" y="38" fill="#f4f4f5" font-size="18" font-weight="bold">Trilateração</text>
+  <text x="20" y="58" fill="#a1a1aa" font-size="10">Clique no mapa para adicionar pontos.</text>
+  <rect x="20" y="72" width="140" height="26" rx="5" fill="#09090b" stroke="#27272a"/>
+  <rect x="23" y="75" width="67" height="20" rx="4" fill="#3f3f46"/>
+  <text x="56" y="89" fill="#fff" font-size="9" text-anchor="middle">km</text>
+  <text x="125" y="89" fill="#a1a1aa" font-size="9" text-anchor="middle">m</text>
+  <g font-size="10">
+    <rect x="20" y="110" width="140" height="62" rx="5" fill="#09090b" stroke="#3f3f46"/>
+    <text x="30" y="128" fill="#e4e4e7" font-weight="bold">Ponto 1</text>
+    <text x="30" y="144" fill="#a1a1aa" font-size="8">Lat: -9.6660 | Lng: -35.7460</text>
+    <text x="30" y="162" fill="#a1a1aa" font-size="8">Raio (km): 1.2</text>
+    <rect x="20" y="180" width="140" height="62" rx="5" fill="#09090b" stroke="#3f3f46"/>
+    <text x="30" y="198" fill="#e4e4e7" font-weight="bold">Ponto 2</text>
+    <text x="30" y="214" fill="#a1a1aa" font-size="8">Lat: -9.6640 | Lng: -35.7250</text>
+    <text x="30" y="232" fill="#a1a1aa" font-size="8">Raio (km): 1.1</text>
+    <rect x="20" y="250" width="140" height="62" rx="5" fill="#09090b" stroke="#3f3f46"/>
+    <text x="30" y="268" fill="#e4e4e7" font-weight="bold">Ponto 3</text>
+    <text x="30" y="284" fill="#a1a1aa" font-size="8">Lat: -9.6800 | Lng: -35.7350</text>
+    <text x="30" y="302" fill="#a1a1aa" font-size="8">Raio (km): 1.0</text>
+  </g>
+  <rect x="181" y="0" width="459" height="400" fill="#e5e7eb"/>
+  <rect x="628" y="0" width="12" height="400" rx="0" fill="#e5e7eb"/>
+  <g stroke="#cbd5e1" stroke-width="6" fill="none">
+    <path d="M181 120 L640 90"/><path d="M300 0 L340 400"/><path d="M181 300 L640 330"/><path d="M520 0 L480 400"/>
+  </g>
+  <g fill="#3b82f6" fill-opacity="0.15" stroke="#3b82f6" stroke-width="2">
+    <circle cx="350" cy="170" r="105"/>
+    <circle cx="490" cy="165" r="95"/>
+    <circle cx="415" cy="280" r="90"/>
+  </g>
+  <g fill="#2563eb"><circle cx="350" cy="170" r="5"/><circle cx="490" cy="165" r="5"/><circle cx="415" cy="280" r="5"/></g>
+  <g fill="#ef4444" stroke="#ef4444" stroke-width="2">
+    <circle cx="425" cy="96" r="5"/><circle cx="430" cy="238" r="5"/>
+    <circle cx="325" cy="272" r="5"/><circle cx="451" cy="198" r="5"/>
+    <circle cx="503" cy="259" r="5"/><circle cx="399" cy="191" r="5"/>
+  </g>
+  <text x="630" y="392" fill="#475569" font-size="9" text-anchor="end">© OpenStreetMap contributors (ilustração)</text>
+</svg>

@@ -1,0 +1,105 @@
+---
+sidebar_position: 1
+title: Instalação
+description: Como baixar, instalar as dependências e executar o Trilateration Map no seu computador.
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Instalação
+
+O Trilateration Map é uma aplicação [React](https://react.dev) criada com
+[Vite](https://vite.dev). Para executá-la localmente você precisa apenas do
+Node.js e do Git.
+
+## Pré-requisitos
+
+| Ferramenta | Versão mínima | Para que serve |
+| --- | --- | --- |
+| Node.js | 20 (recomenda-se a LTS) | Executar o Vite e instalar dependências |
+| npm | o que acompanha o Node.js | Gerenciar os pacotes |
+| Git | qualquer versão recente | Baixar o código-fonte |
+| Navegador | Chrome, Edge ou Firefox atualizados | Abrir a aplicação |
+
+:::note
+É necessário estar conectado à internet enquanto usa a aplicação: as imagens do
+mapa são carregadas dos servidores do OpenStreetMap.
+:::
+
+## 1. Instale o Node.js e o Git
+
+<Tabs groupId="sistema-operacional">
+  <TabItem value="windows" label="Windows" default>
+
+```powershell title="PowerShell (como administrador)"
+winget install OpenJS.NodeJS.LTS
+winget install Git.Git
+```
+
+Feche e abra novamente o terminal para que os comandos `node` e `git` sejam
+reconhecidos.
+
+  </TabItem>
+  <TabItem value="linux" label="Linux (Ubuntu)">
+
+```bash title="Terminal"
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
+source ~/.bashrc
+nvm install --lts
+sudo apt install git
+```
+
+  </TabItem>
+</Tabs>
+
+Confira as versões instaladas:
+
+```bash
+node -v
+npm -v
+git --version
+```
+
+## 2. Baixe o projeto e instale as dependências
+
+<Tabs groupId="sistema-operacional">
+  <TabItem value="windows" label="Windows" default>
+
+```powershell title="PowerShell ou Git Bash"
+git clone https://github.com/wthallys/Trilateration-Map.git
+cd Trilateration-Map
+npm install
+```
+
+  </TabItem>
+  <TabItem value="linux" label="Linux (Ubuntu)">
+
+```bash title="Terminal"
+git clone https://github.com/wthallys/Trilateration-Map.git
+cd Trilateration-Map
+npm install
+```
+
+  </TabItem>
+</Tabs>
+
+## 3. Execute a aplicação
+
+```bash title="Na pasta Trilateration-Map" {1}
+npm run dev
+```
+
+O Vite mostrará no terminal o endereço local, normalmente
+`http://localhost:5173`. Abra-o no navegador e siga para os
+[Primeiros passos](./primeiros-passos.md).
+
+:::tip[Dica]
+Para gerar a versão de produção, use `npm run build`; os arquivos finais ficam na
+pasta `dist/` e podem ser conferidos com `npm run preview`.
+:::
+
+:::warning[Porta ocupada]
+Se a porta 5173 já estiver em uso, o Vite escolhe automaticamente a próxima
+porta livre (5174, 5175…). Use sempre o endereço exibido no terminal.
+:::
